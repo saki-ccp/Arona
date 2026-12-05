@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="settings_canvas">#F6F7FC</color>
+    <color name="settings_canvas_top">#E8EDF9</color>
+    <color name="settings_ink">#242D46</color>
+    <color name="settings_secondary_text">#4F5C74</color>
+    <color name="settings_accent">#3F4E87</color>
+    <color name="settings_outline">#D5DDEF</color>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arona</string>
+    <string name="settings_title">配置网址</string>
+    <string name="settings_description">保存后，轻点桌面图标即可打开这个网站。</string>
+    <string name="url_hint">网站网址</string>
+    <string name="url_example">例如 example.com</string>
+    <string name="save_button">保存并打开</string>
+    <string name="tip_text">以后可长按桌面上的 Arona 图标，选择「更改网址」。</string>
+    <string name="legacy_settings_tip">网页无法继续后退时，按返回键可更改网址。</string>
+    <string name="url_required">请输入网址</string>
+    <string name="url_invalid">请输入有效网址，例如 https://example.com</string>
+    <string name="edit_url">更改网址</string>
+    <string name="exit_app">退出 Arona</string>
+    <string name="opening_page">正在打开网页…</string>
+    <string name="load_error">网页加载失败，请检查网络或网址后重试。</string>
+    <string name="load_http_error">网页加载失败（HTTP %1$d）。</string>
+    <string name="load_ssl_error">无法安全连接到该网站，请检查网址后重试。</string>
+    <string name="retry">重试</string>
+</resources>

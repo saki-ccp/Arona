@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 自定义紧凑的 ActionBar 样式 -->
+    <style name="CompactActionBar" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="actionBarSize">36dp</item>
+        <item name="android:actionBarSize">36dp</item>
+        <item name="displayOptions">showHome</item>
+    </style>
+
+    <style name="AronaSettingsTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/settings_accent</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryVariant">@color/settings_ink</item>
+        <item name="colorSecondary">@color/settings_accent</item>
+        <item name="android:windowBackground">@color/settings_canvas</item>
+        <item name="android:statusBarColor">@color/settings_ink</item>
+    </style>
+
+    <style name="AronaAvatarShape">
+        <item name="cornerSize">20dp</item>
+    </style>
+</resources>
